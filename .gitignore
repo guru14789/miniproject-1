@@ -1,0 +1,25 @@
+# Model files (Large files)
+*.h5
+*.keras
+*.savedmodel
+
+# Virtual Environment
+env/
+venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS specific
+.DS_Store
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+*.code-workspace
